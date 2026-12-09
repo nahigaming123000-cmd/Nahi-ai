@@ -1,0 +1,8 @@
+{
+  "name": "NAHI AI",
+  "description": "Your Personal Voice Assistant powered by Gemini AI, native Android SpeechRecognizer, and TextToSpeech.",
+  "requestFramePermissions": [
+    "RECORD_AUDIO"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
